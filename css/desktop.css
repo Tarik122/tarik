@@ -88,7 +88,7 @@ body { background: #008080; }
 .hifi { flex: 1 1 auto; min-height: 0; overflow: auto; display: grid; grid-template-columns: minmax(0, 1fr) 250px; box-shadow: var(--well); padding: 2px; background: #fff; }
 #deck { align-self: start; } #songs { max-height: 100%; overflow: auto; }
 #songs button { width: 100%; min-height: 40px; display: flex; align-items: center; gap: 10px; padding: 3px 8px; text-align: left; } #songs span { overflow: hidden; } #songs b, #songs small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font: 700 14px/1.2 var(--sans); } #songs small { font-weight: 400; font-size: 13px; }
-#songs i { flex: none; width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle, #fff 1.5px, var(--c) 2px 6px, #111 6.5px); }
+#songs img { flex: none; width: 36px; height: 36px; }
 #songs [aria-pressed=true] { background: var(--title-a); color: #fff; } #songs button:focus-visible { outline: 1px dotted #000; outline-offset: -2px; }
 
 /* ---------- postcard ---------- */

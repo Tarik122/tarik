@@ -23,7 +23,7 @@ The Print button prints the CV on one page.
 
 ## Songs and covers
 
-Previews and album covers load from Apple Music when a visitor plays a record or opens Keepers 2026. A song with `preview: null` has no sound, and a cover that doesn't load is replaced by a plain sleeve.
+Covers are in `covers/`, 600 px square, and belong to the artists and labels. The 30-second previews load from Apple Music when a visitor plays a record; a song with `preview: null` has no sound.
 
 ## Fonts
 

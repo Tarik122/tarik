@@ -56,7 +56,7 @@ window.SITE = {
     { tab: "Study space", sheets: [
       { kind: "note", title: "A free place to study in Općina Centar", text: [
         "For about a year, Armela Rešidović and I have led a campaign for a free study and gathering space for young people in Općina Centar, with support from Youth for Peace and NIT BiH.",
-        "We have collected more than 350 survey responses and more than 490 petition signatures, submitted a proposal to the municipality and met with the mayor.",
+        "We have collected more than 350 survey responses and more than 500 petition signatures, submitted a proposal to the municipality and met with the mayor.",
         "[Sign the petition](https://www.change.org/p/formiranje-besplatnog-prostora-za-u%C4%8Denje-i-okupljanje-mladih-u-op%C4%87ini-centar-sarajevo)",
       ] },
       { kind: "note", title: "European Parliament, Brussels, 2026", text: [

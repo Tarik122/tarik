@@ -154,7 +154,7 @@
     $$("button", list).forEach((b, j) => b.setAttribute("aria-pressed", j === i && state !== "stopped"));
     $("#song").replaceChildren(state === "stopped" ? LINES.stopped : el("span", {}, `${LINES[state]} `, el("a", { href: song.url, textContent: song.title }), `, ${song.artist}`));
   });
-  songs.forEach((s, i) => { const b = el("button", { type: "button" }, el("i"), el("span", {}, el("b", { textContent: s.title }), el("small", { textContent: s.artist }))); b.style.setProperty("--c", s.colour); b.onclick = () => deck.play(i); b.setAttribute("aria-pressed", "false"); list.append(el("li", {}, b)); });
+  songs.forEach((s, i) => { const b = el("button", { type: "button" }, el("img", { alt: "", src: s.cover }), el("span", {}, el("b", { textContent: s.title }), el("small", { textContent: s.artist }))); b.onclick = () => deck.play(i); b.setAttribute("aria-pressed", "false"); list.append(el("li", {}, b)); });
 
   // ---------- postcard ----------
 
