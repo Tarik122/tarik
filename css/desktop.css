@@ -151,8 +151,8 @@ fieldset { width: 100%; margin: 0; border: 1px solid var(--sh); outline: 1px sol
 /* ---------- printing gives you the CV ---------- */
 
 @media print {
-  @page { margin: 12mm 17mm; }
+  @page { margin: 10mm 17mm; }
   html, body { height: auto; overflow: visible; background: #fff; } #desktop { position: static; background: none !important; overflow: visible; }
   #icons, #taskbar, #start-menu, .on-site, .win:not(#cv), .print, #cv > :not(.desk-grey) { display: none !important; } #cv { display: block !important; position: static; width: auto; max-height: none; padding: 0; background: none; box-shadow: none; }
-  .desk-grey { overflow: visible; padding: 0; background: none; box-shadow: none; } .page { max-width: none; padding: 0; box-shadow: none; font-size: 10pt; line-height: 1.25; } .page h1 { font-size: 20pt; margin-bottom: 4pt; } .page h2 { font-size: 12.5pt; margin: 9pt 0 4pt; padding-bottom: 2pt; break-after: avoid; } .page p + p { margin-top: 3pt; } .page h3 { font-size: 10pt; line-height: 1.25; margin-top: 4.5pt; break-after: avoid; } .page a { color: #000; }
+  .desk-grey { overflow: visible; padding: 0; background: none; box-shadow: none; } .page { max-width: none; padding: 0; box-shadow: none; font-size: 9.7pt; line-height: 1.22; } .page h1 { font-size: 20pt; margin-bottom: 4pt; } .page h2 { font-size: 12.5pt; margin: 7pt 0 3pt; padding-bottom: 1.5pt; break-after: avoid; } .page p + p { margin-top: 2pt; } .page h3 { font-size: 9.7pt; line-height: 1.22; margin-top: 3.5pt; break-after: avoid; } .page a { color: #000; }
 }

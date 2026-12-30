@@ -29,7 +29,7 @@ window.SITE = {
     { tab: "Druga perspektiva", sheets: [
       { kind: "printout", image: "shots/dp.jpg", alt: "The front page of drugaperspektiva.org, with the soap story as the lead", url: "https://drugaperspektiva.org/", caption: "drugaperspektiva.org, December 2026" },
       { kind: "note", title: "Druga perspektiva", text: [
-        "The student newspaper of Druga gimnazija Sarajevo, editorially and financially independent from the school. I founded it, I'm its editor-in-chief, and I run the website.",
+        "The student newspaper of Druga gimnazija Sarajevo, editorially and financially independent from the school. I founded it in June 2024, I'm its editor-in-chief, and I built and run the website.",
         "More than 50 student journalists, over 100 published articles, and more than 100,000 monthly Instagram views for the past three months.",
         "[Read it](https://drugaperspektiva.org/) or [follow it on Instagram](https://www.instagram.com/drugaperspektiva.dgs/).",
       ] },
@@ -55,12 +55,13 @@ window.SITE = {
     ] },
     { tab: "Study space", sheets: [
       { kind: "note", title: "A free place to study in Općina Centar", text: [
-        "For about a year, Armela Rešidović and I have led a campaign for a free study and gathering space for young people in Općina Centar, with support from Youth for Peace and NIT BiH.",
-        "We have collected more than 350 survey responses and more than 500 petition signatures, submitted a proposal to the municipality and met with the mayor.",
+        "For about a year, Armela Rešidović and I have led a campaign for a free study and gathering space for young people in Općina Centar, with support from Youth for Peace, Aspyre Europe and NIT BiH.",
+        "We surveyed students and got more than 350 responses, looked for spaces that could work, and collected more than 500 petition signatures. The target was 200.",
+        "We also submitted a proposal to the municipality, contacted council members and met with the mayor.",
         "[Sign the petition](https://www.change.org/p/formiranje-besplatnog-prostora-za-u%C4%8Denje-i-okupljanje-mladih-u-op%C4%87ini-centar-sarajevo)",
       ] },
       { kind: "note", title: "European Parliament, Brussels, 2026", text: [
-        "We presented the project as part of ASPYRE Europe, an EU programme for young people from Bosnia, Italy and Romania.",
+        "We presented the project as part of Aspyre Europe, an EU programme for young people from Bosnia, Italy and Romania.",
         "There we discussed it with Parliament Vice-President Nicolae Ștefănuță and met Italian MEP Brando Benifei.",
       ] },
     ] },
@@ -70,8 +71,9 @@ window.SITE = {
       { kind: "note", title: "Extended Essay", text: ["Did the Federation's Sunday closing law reduce retail sales? Republika Srpska is the comparison group."] },
     ] },
     { tab: "Photo, video", sheets: [
+      { kind: "printout", image: "shots/vimoksha.jpg", alt: "A still from the video: a webcam window open on an old Windows desktop", url: "https://www.youtube.com/watch?v=6hy9dveS6bA", caption: "Vimoksha and Stoposto, Nazovi nekog osim dilera 2" },
+      { kind: "note", title: "Music video for Vimoksha, 2026", text: ["I turned raw webcam footage into an old Windows desktop in After Effects, and worked with the artist on the direction and revisions.", "[Watch the video](https://www.youtube.com/watch?v=6hy9dveS6bA)"] },
       { kind: "note", title: "Chasing Deadlines", text: ["My first project on film: an exhibition of nine black-and-white photographs about being a high school student, with a website that copies the interface of ManageBac.", "[Look at the contact sheet](film)"] },
-      { kind: "note", title: "Music video, 2026", text: ["Freelance motion graphics editor on Vimoksha's video for a remix of \"Nazovi nekog osim dilera\" featuring Stoposto. Made in After Effects."] },
       { kind: "note", title: "School", text: ["I have photographed many school events and made one of the senior films."] },
       { kind: "note", title: "Film", text: ["I shoot on an Olympus OM-2 and develop and scan the film myself. There's more at [@tarikshootsfilm](https://instagram.com/tarikshootsfilm)."] },
     ] },
