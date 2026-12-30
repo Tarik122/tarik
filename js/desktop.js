@@ -149,7 +149,7 @@
 
   // ---------- newspaper and video ----------
 
-  const news = window.Front($(".paper"), window.STORIES), video = window.Video($("#player"), () => deck.stop());
+  const news = window.Front($(".paper"), window.STORIES), video = window.Video($("#player"), SITE.clips, rich, () => deck.stop());
 
   // ---------- record player ----------
 
@@ -191,9 +191,10 @@
 
   // ---------- start ----------
 
-  // Links such as #film open that window, also from another page.
-  document.addEventListener("click", (e) => { const a = e.target.closest('a[href^="#"]'), id = a?.hash.slice(1); if (wins[id]) { e.preventDefault(); open(id, a); } });
-  const visit = () => { const id = location.hash.slice(1); if (wins[id] && id !== "photo") open(id, null, true); };
+  // Links such as #film open that window, also from another page. The name of a clip opens the player with that clip.
+  const clip = (id) => (video.pick(id) ? "player" : id);
+  document.addEventListener("click", (e) => { const a = e.target.closest('a[href^="#"]'), id = clip(a?.hash.slice(1)); if (wins[id]) { e.preventDefault(); open(id, a); } });
+  const visit = () => { const id = clip(location.hash.slice(1)); if (wins[id] && id !== "photo") open(id, null, true); };
   if (desk.clientWidth > 1200) open("film", null, true);
   open("cv", null, true); visit(); addEventListener("hashchange", visit);
 }

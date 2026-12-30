@@ -17,10 +17,10 @@ It is plain HTML, CSS and JavaScript. There is nothing to install or build: open
 | Photos | `photos/`: `1.jpg` (1500 px) and `1-small.jpg` (600 px), and so on |
 | Photo titles, and which photo goes on which contact sheet | `photos` and `sheets` in `js/content.js` |
 | Front page | Updates itself from drugaperspektiva.org. `js/stories.js` and `front/` are the copy it shows first, or when that site can't be reached |
-| Video | `video/dilera.mp4`, and the credits in `index.html` under "Media Player" |
+| Videos | `clips` in `js/content.js`. A clip called `nettles` plays `video/nettles.mp4` and starts from the picture `video/nettles.jpg` |
 | Wallpapers | `photos/wall/`, dithered from four of the photos |
 
-Links in `js/content.js` are written `[words](https://address)`. `[words](film)` opens a window; the windows are `cv`, `film`, `folders`, `front`, `player`, `records`, `post`, `bin` and `display`. Adding `#film` to the address opens that window too.
+Links in `js/content.js` are written `[words](https://address)`. `[words](film)` opens a window; the windows are `cv`, `film`, `folders`, `front`, `player`, `records`, `post`, `bin` and `display`. The name of a clip, such as `nettles`, opens the player with that clip. Adding `#film` to the address opens that window too.
 
 The Print button prints the CV on one page.
 

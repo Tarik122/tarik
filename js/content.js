@@ -104,7 +104,9 @@ window.SITE = {
     ] },
     { tab: "Photo, video", sheets: [
       { kind: "printout", image: "shots/vimoksha.jpg", alt: "A still from the video: a webcam window open on an old Windows desktop", url: "https://www.youtube.com/watch?v=6hy9dveS6bA", caption: "Vimoksha and Stoposto, Nazovi nekog osim dilera 2" },
-      { kind: "note", title: "Music video for Vimoksha, 2026", text: ["I turned raw webcam footage into an old Windows desktop in After Effects, and worked with the artist on the direction and revisions.", "[Play the video](player)"] },
+      { kind: "note", title: "Music video for Vimoksha, 2026", text: ["I turned raw webcam footage into an old Windows desktop in After Effects, and worked with the artist on the direction and revisions.", "[Play the video](dilera)"] },
+      { kind: "printout", image: "shots/corporativo.jpg", alt: "A still from the clip: a blue paper cut-out of a woman inside an old copy of Paint, with a line of the song typed next to her", url: "#corporativo", caption: "Corporativo, a lyric clip for the Vimoksha song" },
+      { kind: "printout", image: "shots/nettles.jpg", alt: "A still from the video: a stinging nettle growing up through a printed encyclopedia page", url: "#nettles", caption: "Nettles, a fan-made lyric video for the Ethel Cain song" },
       { kind: "note", title: "Chasing Deadlines", text: ["My first project on film: an exhibition of nine black-and-white photographs about being a high school student, with a website that copies the interface of ManageBac.", "[Look at the contact sheet](film)"] },
       { kind: "note", title: "School", text: ["I have photographed many school events and made one of the senior films."] },
       { kind: "note", title: "Film", text: ["I shoot on an Olympus OM-2 and develop and scan the film myself. There's more at [@tarikshootsfilm](https://instagram.com/tarikshootsfilm)."] },
@@ -114,6 +116,13 @@ window.SITE = {
       { kind: "printout", image: "shots/games.jpg", alt: "The games page of Druga perspektiva with two pixel-art covers", url: "https://drugaperspektiva.org/igre/", caption: "The games page on Druga perspektiva" },
       { kind: "printout", image: "shots/albums.jpg", alt: "A ranked list of albums", url: "https://tarik122.github.io/albumrankings/", caption: "Album Ranker, which sorts my albums by asking me to choose between two at a time" },
     ] },
+  ],
+
+  // Media Player. `size` is the width and height of the video, `length` is in seconds.
+  clips: [
+    { id: "dilera", title: "Nazovi nekog osim dilera", lang: "bs", artist: "Vimoksha, featuring Stoposto", size: [16, 9], length: 197.7, credit: "Edited by Tarik Bećarević, 2026. [Also on YouTube](https://www.youtube.com/watch?v=6hy9dveS6bA)" },
+    { id: "corporativo", title: "Corporativo", artist: "Vimoksha", size: [4, 3], length: 32.9, credit: "Lyric clip by Tarik Bećarević" },
+    { id: "nettles", title: "Nettles", artist: "Ethel Cain", size: [3, 4], length: 67.1, credit: "Fan-made lyric video by Tarik Bećarević" },
   ],
 
   // Recycle Bin.
