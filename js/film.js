@@ -1,6 +1,6 @@
-// The contact sheets: strips of film, a loupe, and a switch that shows the negatives.
+// The contact sheets: strips of film and a loupe.
 window.Film = (SITE, show) => {
-  const sheet = document.querySelector(".sheet"), loupe = document.querySelector(".loupe"), name = document.querySelector("#film-name"), toggle = document.querySelector("#negatives"), rolls = document.querySelector("#rolls");
+  const sheet = document.querySelector(".sheet"), loupe = document.querySelector(".loupe"), name = document.querySelector("#film-name"), rolls = document.querySelector("#rolls");
   const fine = matchMedia("(hover: hover) and (pointer: fine)"), by = (n) => SITE.photos.find((p) => p.n === n), ZOOM = 2.4, HINT = "Click a frame to see it large";
 
   // Frames are numbered from 1 on every sheet, whatever their files are called.
@@ -9,11 +9,11 @@ window.Film = (SITE, show) => {
 
   // Upright photos sit on upright strips, so nothing has to be turned sideways.
   const frame = (n, i) => `<button type="button" data-n="${n}" aria-label="${label(n)}" style="--i:${i}"><img src="photos/${n}-small.jpg" alt=""></button><u style="--i:${i}">${frames(n).indexOf(n) + 1}</u>`;
-  const strip = ([place, way, ns, edge], colour) => `<div class="strip ${place} ${way}${colour ? " colour" : ""}" style="--n:${ns.length}"><i class="holes"></i><i class="holes"></i>${edge ? `<b>${edge}</b>` : ""}${ns.map(frame).join("")}</div>`;
+  const strip = ([place, way, ns, edge]) => `<div class="strip ${place} ${way}" style="--n:${ns.length}"><i class="holes"></i><i class="holes"></i>${edge ? `<b>${edge}</b>` : ""}${ns.map(frame).join("")}</div>`;
   let copy;
   const lay = (s) => {
     sheet.dataset.sheet = s.id; copy?.remove(); copy = null; loupe.classList.remove("on"); name.textContent = HINT; sheet.parentNode.scrollTop = 0;
-    sheet.innerHTML = s.strips.map((t) => strip(t, s.colour)).join("") + (s.label ? `<div class="sticker">${[s.title, ...s.label].map((l) => `<p>${l}</p>`).join("")}</div>` : "");
+    sheet.innerHTML = s.strips.map(strip).join("") + (s.label ? `<div class="sticker">${[s.title, ...s.label].map((l) => `<p>${l}</p>`).join("")}</div>` : "");
     rolls.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.textContent === s.title));
   };
   for (const s of SITE.sheets) { const b = document.createElement("button"); b.type = "button"; b.className = "btn"; b.textContent = s.title; b.onclick = () => lay(s); rolls.append(b); }
@@ -33,6 +33,5 @@ window.Film = (SITE, show) => {
   });
   sheet.addEventListener("pointerleave", () => loupe.classList.remove("on"));
 
-  toggle.onclick = () => { const on = sheet.parentNode.classList.toggle("lit"); toggle.setAttribute("aria-pressed", on); };
   return { frames, label };
 };

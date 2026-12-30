@@ -14,8 +14,8 @@ window.SITE = {
   // Contact sheets. A strip is [place on the sheet, "up" or "along", photo numbers, words along the edge]; the places are set in css/desktop.css.
   sheets: [
     { id: "deadlines", title: "Chasing Deadlines", label: ["Olympus OM-2, Zuiko 50mm f/1.4", "Druga gimnazija Sarajevo, 2025"], strips: [["a", "up", [1, 2, 7], "KENTMERE 100"], ["b", "up", [3, 5], "ILFORD HP5 PLUS"], ["c", "along", [4, 6], "KENTMERE 100"], ["d", "along", [8, 9], "ILFORD HP5 PLUS"]] },
-    { id: "protest", title: "Protest", label: ["Sarajevo, February 2026"], colour: true, strips: [["b", "along", [10, 11]], ["d", "along", [12]], ["c", "along", [13, 14]], ["a", "up", [15]]] },
-    { id: "colour", title: "Colour", colour: true, strips: [["a", "up", [16, 17, 18]], ["b", "up", [19, 20, 21]], ["c", "up", [22, 23, 24]], ["d", "up", [25, 26]], ["e", "along", [27]]] },
+    { id: "protest", title: "Protest", label: ["Sarajevo, February 2026"], strips: [["b", "along", [10, 11]], ["d", "along", [12]], ["c", "along", [13, 14]], ["a", "up", [15]]] },
+    { id: "colour", title: "Colour", strips: [["a", "up", [16, 17, 18]], ["b", "up", [19, 20, 21]], ["c", "up", [22, 23, 24]], ["d", "up", [25, 26]], ["e", "along", [27]]] },
     { id: "bw", title: "Black and white", strips: [["a", "up", [28, 29]], ["b", "up", [30, 31]], ["c", "up", [32, 33]]] },
   ],
 
