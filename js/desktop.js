@@ -114,10 +114,11 @@
   function show(n, from) {
     at = n; const p = SITE.photos.find((q) => q.n === n), img = $(".mount img", photo);
     img.src = `photos/${n}.jpg`; img.alt = p.title; $(".mount", photo).classList.toggle("tall", !!p.tall);
-    $("h3", photo).textContent = p.title; $(".caption p", photo).textContent = p.text; $("#stock").textContent = p.film; $("#photo-bar").textContent = `${n}. ${p.title}`;
+    $("h3", photo).textContent = p.title; $(".caption p", photo).textContent = p.text || ""; $("#stock").textContent = p.film || ""; $("#photo-bar").textContent = film.label(n);
+    $(".viewer", photo).classList.toggle("bare", !p.text);
     $("#pin").textContent = pinned.has(n) ? "Take off desktop" : "Put on desktop"; open("photo", from);
   }
-  const count = SITE.photos.length, go = (d) => show(((at - 1 + d + count) % count) + 1);
+  const go = (d) => { const f = film.frames(at); show(f[(f.indexOf(at) + d + f.length) % f.length]); };
   $("#prev").onclick = () => go(-1); $("#next").onclick = () => go(1);
   photo.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
   function pin(n) {
@@ -127,7 +128,7 @@
     f.addEventListener("pointerdown", () => (f.style.zIndex = ++top)); f.ondblclick = () => pin(n); f.onkeydown = (e) => { if (e.key === "Delete" || e.key === "Backspace") pin(n); }; draggable(f, f);
   }
   $("#pin").onclick = () => { pin(at); $("#pin").textContent = pinned.has(at) ? "Take off desktop" : "Put on desktop"; };
-  window.Film(SITE, show);
+  const film = window.Film(SITE, show);
 
   // ---------- filing cabinet ----------
 
