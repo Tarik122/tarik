@@ -3,138 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tarik's desktop</title>
-<meta name="description" content="Tarik's corner of the internet: an old desktop with a record player, a light table full of negatives and a filing cabinet in it.">
-<meta name="theme-color" content="#5d6fb3">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23221d1f'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23564b4e'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23e9654b'/%3E%3Ccircle cx='16' cy='16' r='1.5' fill='%23fff3c9'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css">
+<title>Tarik Bećarević</title>
+<meta name="description" content="Tarik Bećarević, IB student in Sarajevo. Founder and editor-in-chief of the student newspaper Druga perspektiva. Journalism, economics, film photography and motion graphics.">
+<meta name="theme-color" content="#008080">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath d='M1 2h14v12H1z'/%3E%3Cpath fill='%23fff' d='M2 3h2v2H2zM6 3h2v2H6zM10 3h2v2h-2zM2 11h2v2H2zM6 11h2v2H6zM10 11h2v2h-2z'/%3E%3Cpath fill='%23008080' d='M2 6h12v4H2z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/shared.css">
+<link rel="stylesheet" href="css/desktop.css">
+<noscript><style>#cv { display: flex !important; } #taskbar { display: none !important; }</style></noscript>
 </head>
 <body>
 
 <div id="desktop">
-  <canvas id="wallpaper" aria-hidden="true"></canvas>
-  <div id="smoke" aria-hidden="true"><i></i><i></i><i></i></div>
   <nav id="icons" aria-label="Desktop"></nav>
 
   <main id="windows">
 
-    <section class="win" id="hello" data-title="hello.txt" data-icon="note" data-status="Written by hand, saved to disk">
-      <div class="ruled">
-        <h1 id="hello-title"></h1>
-        <div id="hello-text"></div>
-        <svg class="mug" viewBox="0 0 120 110" aria-hidden="true">
-          <path d="M22 50c1 18 2 34 7 44 9 6 38 6 47 0 5-11 6-27 7-45M22 50c12-5 49-6 61-1-9 7-50 7-61 1M83 57c17-5 23 5 19 15-3 9-12 13-22 12M84 65c8-3 11 1 9 7-2 5-6 7-11 7"/>
-          <path d="M39 38c-7-8 6-12 0-22M53 36c-7-9 7-14 0-27M67 38c-6-8 6-12 1-21"/>
-          <path d="M43 68c2-6 9-5 9 1 1-6 9-6 9 0 0 6-6 9-9 13-4-4-9-8-9-14M12 100c24 5 64 6 92-1"/>
-        </svg>
+    <!-- The CV. Edit the text right here. -->
+    <section class="win" id="cv" data-title="CV.doc" data-icon="doc" data-width="680">
+      <div class="tools"><button type="button" class="btn" id="print">Print</button><button type="button" class="btn" data-open="folders">Folders</button><button type="button" class="btn" data-open="post">Contact</button></div>
+      <div class="ruler" aria-hidden="true"></div>
+      <div class="desk-grey">
+        <article class="page">
+          <header>
+            <h1>Tarik Bećarević</h1>
+            <p>IB Diploma Programme student at Druga gimnazija Sarajevo. I plan to study economics and journalism.</p>
+            <p class="contacts"><a href="mailto:tarik@becarevic.net">tarik@becarevic.net</a> <a href="https://instagram.com/tarikbecarevic">instagram.com/tarikbecarevic</a> <a href="https://github.com/Tarik122">github.com/Tarik122</a></p>
+          </header>
+
+          <h2>Journalism and writing</h2>
+          <h3>Druga perspektiva <span>Founder, editor-in-chief</span></h3>
+          <p>A student newspaper that is editorially and financially independent from the school. I also manage its <a href="https://drugaperspektiva.org/">website</a>. It has more than 50 student journalists and over 100 published articles, and has had more than 100,000 monthly Instagram views for the past three months.</p>
+          <p>In December 2026 I published <a href="https://drugaperspektiva.org/ucenici-druge-gimnazije-vec-dvije-godine-nemaju-sapuna-ni-toalet-papira/">an article on the lack of soap and toilet paper in student bathrooms</a>, which a classmate and I had checked for one week every semester over two years. It included the administration's written response. Soap arrived at the school the following day.</p>
+          <h3>The Confluence <span>Essay, Issue 3</span></h3>
+          <p><a href="https://www.the-confluence.org/articles/the-woman-who-wasted-my-time">"The Woman Who Wasted My Time"</a> begins on a bus from Zagreb, where I planned to work and ended up talking to a 78-year-old retired teacher. It questions the pressure to make every hour productive.</p>
+          <h3>The New Yorker <span>Quoted, 2025</span></h3>
+          <p>In Kyle Chayka's column <a href="https://www.newyorker.com/culture/infinite-scroll/are-you-experiencing-posting-ennui">"Are You Experiencing Posting Ennui?"</a></p>
+          <h3>Agelast <span>In progress</span></h3>
+          <p>A long-form article in Bosnian on whether resisting AI in education is futile, with interviews and a survey of over 100 students.</p>
+
+          <h2>Civic initiative</h2>
+          <h3>Study space in Općina Centar <span>Co-lead</span></h3>
+          <p>A campaign with Armela Rešidović for a free study and gathering space for young people, supported by Youth for Peace and NIT BiH. More than 350 survey responses, more than 490 petition signatures, a proposal to the municipality and a meeting with the mayor. In 2026 we presented it at the European Parliament in Brussels as part of ASPYRE Europe.</p>
+
+          <h2>Economics</h2>
+          <h3>Economics Olympiad <span>Third place nationally</span></h3>
+          <p>I represented Bosnia and Herzegovina at the 2026 International Final Round in Greece.</p>
+          <h3>Economics World Cup <span>Finalist, school team</span></h3>
+          <p>We made a video on a war economy as a news report, filmed on location, including at an armed forces base and in City Hall.</p>
+          <h3>Extended Essay</h3>
+          <p>Whether the Federation's Sunday closing law reduced retail sales, with Republika Srpska as the comparison group.</p>
+
+          <h2>Photography and video</h2>
+          <h3>Chasing Deadlines <span>Exhibition, 2025</span></h3>
+          <p>Nine black-and-white photographs about being a high school student, shot on film. <a href="#film">See the contact sheet</a>, or the <a href="https://deadlines.becarevic.net/">exhibition site</a>. I develop and scan my film myself.</p>
+          <h3>Motion graphics <span>Freelance, 2026</span></h3>
+          <p>Vimoksha's music video for a remix of "Nazovi nekog osim dilera" featuring Stoposto, made in After Effects.</p>
+          <h3>At school</h3>
+          <p>I have photographed many school events and made one of the senior films.</p>
+
+          <h2>Leadership</h2>
+          <p>Class president in DP1 and DP2. Vice president of the student council this year, after a year as a member. DGSMUN twice, and UWC MUN.</p>
+
+          <h2>Volunteering</h2>
+          <p>Sarajevo Film Festival, Diplomatic Winter Bazaar, an AI summit and the OREA Art Market.</p>
+
+          <h2>Languages</h2>
+          <p>Bosnian, English, and German at B2 level (DSD I diploma).</p>
+        </article>
       </div>
     </section>
 
-    <section class="win" id="records" data-title="Record Player" data-icon="records">
-      <div class="hifi">
-        <div class="deck">
-          <canvas class="wood" aria-hidden="true"></canvas>
-          <button id="platter" type="button" aria-label="Start or stop the record">
-            <span class="vinyl"><span class="label"></span><span class="glint"></span></span>
-            <span class="pin"></span>
-          </button>
-          <svg class="arm" viewBox="0 0 560 400" aria-hidden="true">
-            <defs>
-              <linearGradient id="tube" gradientUnits="userSpaceOnUse" x1="444" x2="452"><stop offset="0" stop-color="#8f8b84"/><stop offset=".35" stop-color="#fbf9f2"/><stop offset="1" stop-color="#7c776f"/></linearGradient>
-              <radialGradient id="base" cx=".38" cy=".32"><stop offset="0" stop-color="#f6f1e3"/><stop offset="1" stop-color="#a79f8e"/></radialGradient>
-            </defs>
-            <circle cx="452" cy="98" r="45" fill="#000" opacity=".28"/>
-            <circle cx="448" cy="92" r="45" fill="url(#base)" stroke="#5c5346"/>
-            <circle cx="448" cy="92" r="31" fill="#cfc7b5" stroke="#8d8372"/>
-            <rect x="466" y="300" width="14" height="26" rx="3" fill="#2a2422"/>
-            <g id="arm-shadow" opacity=".28"><path d="M453 60V312l-8 34" fill="none" stroke="#000" stroke-width="8" stroke-linecap="round"/></g>
-            <g id="arm">
-              <rect x="436" y="22" width="24" height="34" rx="4" fill="#38302d"/><rect x="439" y="24" width="5" height="30" rx="2" fill="#6d615b"/>
-              <path d="M448 50V306" stroke="url(#tube)" stroke-width="7" stroke-linecap="round"/>
-              <path d="M444.8 56V304" stroke="#fff" stroke-width="1.2" opacity=".8"/>
-              <path d="M448 304l-3 14" stroke="#cfc9bd" stroke-width="7" stroke-linecap="round"/>
-              <path d="M437 314l17 3-5 30-13-2z" fill="#e9654b" stroke="#7c2c21"/><path d="M440 320l10 2" stroke="#ffd9cc" stroke-width="2"/>
-              <path d="M454 326l12-4" stroke="#38302d" stroke-width="3" stroke-linecap="round"/>
-            </g>
-            <circle cx="448" cy="92" r="16" fill="#3b3330"/><circle cx="444" cy="87" r="5" fill="#8d817a"/>
-          </svg>
-          <button class="key" id="start-stop" type="button">Start</button>
-          <div class="speeds" role="group" aria-label="Speed">
-            <button type="button" id="rpm33" data-rpm="33" aria-pressed="true" aria-label="33 rpm">33</button>
-            <button type="button" id="rpm45" data-rpm="45" aria-pressed="false" aria-label="45 rpm">45</button>
+    <section class="win" id="film" data-title="Contact sheet" data-icon="film" data-width="820">
+      <div class="lightbox"><div class="sheet"></div><div class="loupe" aria-hidden="true"></div></div>
+      <div class="tools under"><button type="button" class="btn" id="negatives" aria-pressed="false">Negatives</button><p id="film-name" aria-live="polite">Click a frame to see it large</p></div>
+    </section>
+
+    <section class="win" id="photo" data-title="Photo" data-icon="photo" data-width="880">
+      <div class="viewer"><div class="mount"><img alt=""></div><div class="caption"><h3></h3><p></p><dl><dt>Camera</dt><dd>Olympus OM-2</dd><dt>Lens</dt><dd>Zuiko 50mm f/1.4</dd><dt>Film</dt><dd id="stock"></dd></dl></div></div>
+      <div class="tools under"><button type="button" class="btn" id="prev">Previous</button><button type="button" class="btn" id="next">Next</button><button type="button" class="btn" id="pin">Put on desktop</button></div>
+    </section>
+
+    <section class="win" id="folders" data-title="Filing cabinet" data-icon="folder" data-width="860">
+      <div class="drawer"><div class="tabs" role="tablist" aria-label="Folders"></div><div class="folder" id="folder" role="tabpanel"></div></div>
+    </section>
+
+    <section class="win" id="records" data-title="Records of the year" data-icon="records" data-width="800">
+      <div class="hifi"><div id="deck"></div><ol id="songs"></ol></div>
+      <div class="tools under"><p id="song">Pick a record</p><a class="btn" href="2026.html">Whole list</a></div>
+    </section>
+
+    <section class="win" id="post" data-title="Postcard" data-icon="post" data-width="720">
+      <div class="desk-grey">
+        <form class="postcard">
+          <div class="write"><label for="message">Dear Tarik,</label><textarea id="message"></textarea></div>
+          <div class="address">
+            <div class="stamp"><img src="photos/3-small.jpg" alt="Stamp with a photograph of a crumpled page"></div>
+            <svg class="postmark" viewBox="0 0 190 100" aria-hidden="true"><g fill="none" stroke="#000" stroke-width="2"><circle cx="50" cy="50" r="42"/><circle cx="50" cy="50" r="27"/><path d="M98 30c12-6 18 6 30 0s18 6 30 0 18 6 30 0M98 43c12-6 18 6 30 0s18 6 30 0 18 6 30 0M98 56c12-6 18 6 30 0s18 6 30 0 18 6 30 0M98 69c12-6 18 6 30 0s18 6 30 0 18 6 30 0"/></g><path id="ring" d="M50 85a35 35 0 1 1 .1 0" fill="none"/><text font-size="11" letter-spacing="1.6"><textPath href="#ring" startOffset="22%">SARAJEVO</textPath></text><text class="day" x="50" y="48" text-anchor="middle" font-size="13"></text><text class="year" x="50" y="62" text-anchor="middle" font-size="11"></text></svg>
+            <address></address>
           </div>
-          <label class="fader"><input id="volume" type="range" min="0" max="100" value="70" aria-label="Volume"><span>Vol</span></label>
-        </div>
-        <div class="crate" role="group" aria-label="Records"></div>
+        </form>
       </div>
+      <div class="tools under"><button class="btn" type="button" id="send">Send</button><button class="btn" type="button" id="copy">Copy address</button><p id="post-note">Send opens your mail program</p></div>
     </section>
 
-    <section class="win" id="film" data-title="Light Table" data-icon="film">
-      <div class="lightbox">
-        <div class="sheet">
-          <canvas aria-hidden="true"></canvas>
-          <div class="frames"></div>
-          <div class="loupe" aria-hidden="true"><canvas></canvas></div>
-        </div>
-      </div>
-      <div class="strip-tools">
-        <button type="button" class="btn" id="film-prev">Previous</button>
-        <button type="button" class="btn" id="film-next">Next</button>
-        <p id="film-caption" aria-live="polite"></p>
-        <button type="button" class="btn" id="film-print">Print it</button>
-      </div>
+    <section class="win" id="bin" data-title="Recycle Bin" data-icon="bin" data-width="560">
+      <div class="files"></div>
     </section>
 
-    <section class="win" id="folders" data-title="Filing Cabinet" data-icon="folder">
-      <div class="drawer"></div>
-    </section>
-
-    <section class="win" id="post" data-title="Postcard" data-icon="post">
-      <form class="postcard">
-        <label for="message">Dear Tarik,</label>
-        <textarea id="message" placeholder="Write something here"></textarea>
-        <div class="address">
-          <canvas class="stamp" width="60" height="72" role="img" aria-label="Stamp with a cat on it"></canvas>
-          <svg class="postmark" viewBox="0 0 150 80" aria-hidden="true"><g fill="none" stroke="#3a4a86" stroke-width="2" opacity=".7"><circle cx="42" cy="40" r="33"/><circle cx="42" cy="40" r="23"/><path d="M80 20c12-6 20 6 32 0s20 6 32 0M80 33c12-6 20 6 32 0s20 6 32 0M80 46c12-6 20 6 32 0s20 6 32 0M80 59c12-6 20 6 32 0s20 6 32 0"/></g></svg>
-          <address></address>
-          <div class="tapes"></div>
-        </div>
-        <div class="send"><button class="btn" type="submit" id="send">Send</button><button class="btn" type="button" id="copy-email" hidden>Copy address</button></div>
-      </form>
-    </section>
-
-    <section class="win" id="bin" data-title="Recycle Bin" data-icon="bin" data-status="Click a piece of paper to smooth it out">
-      <div class="scraps"></div>
-    </section>
-
-    <section class="win" id="display" data-title="Display Properties" data-icon="screen">
-      <div class="props">
-        <div class="monitor"><canvas id="preview" width="152" height="104" aria-hidden="true"></canvas></div>
-        <fieldset><legend>Wallpaper</legend><div id="papers"></div></fieldset>
-        <button type="button" class="btn" id="display-ok">OK</button>
-      </div>
+    <section class="win" id="display" data-title="Display Properties" data-icon="screen" data-width="400">
+      <div class="props"><div class="monitor"><div id="preview"></div></div><fieldset><legend>Wallpaper</legend><div id="papers"></div></fieldset><button type="button" class="btn" id="display-ok">OK</button></div>
     </section>
 
   </main>
-
-  <button id="cat" type="button" aria-label="A sleeping cat"><canvas width="24" height="16"></canvas><span></span></button>
 </div>
 
 <footer id="taskbar">
-  <button id="start" type="button" aria-expanded="false" aria-controls="start-menu"><i></i>Start</button>
+  <button id="start" type="button" class="btn" aria-expanded="false" aria-controls="start-menu"><img alt="">Start</button>
   <div id="tasks" role="group" aria-label="Open windows"></div>
-  <div id="tray"><button type="button" id="tray-music" aria-label="Play the record"></button><time id="clock"></time></div>
+  <div id="tray"><time id="clock"></time></div>
 </footer>
 
 <div id="start-menu" hidden><div class="spine"><b>Tarik</b> 98</div><ul></ul></div>
-<button id="off" type="button" hidden>It's now safe to go and make some tea.<small>Press anywhere to come back</small></button>
-
-<noscript><p class="nojs">This desktop needs JavaScript to start up.</p></noscript>
+<button id="off" type="button" hidden>It's now safe to turn off your computer.<small>Click to restart</small></button>
 
 <script src="js/content.js"></script>
+<script src="js/favourites.js"></script>
 <script src="js/pixels.js"></script>
-<script src="js/music.js"></script>
+<script src="js/player.js"></script>
 <script src="js/film.js"></script>
-<script src="js/desk.js"></script>
+<script src="js/desktop.js"></script>
 </body>
 </html>

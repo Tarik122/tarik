@@ -1,0 +1,38 @@
+/* 2026.html */
+
+html, body { height: 100%; overflow: hidden; background: #008080; }
+.frame { height: 100dvh; display: flex; flex-direction: column; padding: 4px; background: var(--face); box-shadow: var(--out); }
+.tools { flex: none; display: flex; gap: 4px; padding: 4px 0; overflow-x: auto; } .tools i { flex: none; width: 2px; margin: 4px; box-shadow: var(--thin); } .tools .btn { flex: none; min-width: 0; }
+#page { flex: 1; min-height: 0; overflow: auto; scroll-behavior: smooth; background: #fff; box-shadow: var(--well); scrollbar-color: var(--face) var(--lt); outline: 0; font: 17px/1.4 var(--sans); }
+section { padding: 56px max(28px, calc((100% - 1180px) / 2)) 64px; }
+h2 { font: 700 33px/1.1 var(--ui); margin-bottom: 26px; } .bar h2 { margin: 0; }
+h3 { font: 700 19px/1.2 var(--sans); } h3 a { color: inherit; text-decoration: none; } h3 a:hover { text-decoration: underline; }
+
+/* records */
+.top { background: #0000ff; color: #fff; --link: #fff; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 620px); gap: 0 48px; padding-top: 40px; }
+.words { display: flex; flex-direction: column; } h1 { font: 700 clamp(66px, 8.6vw, 121px)/.94 var(--ui); margin: -4px 0 24px; } #intro { font-size: 20px; line-height: 1.4; max-width: 30em; } #song { margin-top: auto; padding-top: 20px; font: 19px/1.35 var(--ui); min-height: 70px; }
+.top h2 { grid-column: 1 / -1; margin-top: 52px; } #singles { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 30px 22px; }
+.sleeve { display: grid; place-items: center; width: 100%; aspect-ratio: 1; background: #f3f3f3; box-shadow: inset 0 0 0 1px #0002, inset -1px -2px #0002; container-type: inline-size; }
+.hole { width: 53%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #111 0 4%, #0000 4.6%), var(--c); box-shadow: 0 0 0 1.4cqw #111, inset 0 1px 3px #0006; color: var(--k); display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 7.5cqw 4cqw 6.5cqw; font: 700 5.8cqw/1.04 var(--sans); }
+.hole b { max-width: 90%; max-height: 13cqw; overflow: hidden; } .hole span { font-weight: 400; font-size: 5cqw; max-width: 78%; max-height: 10.4cqw; overflow: hidden; }
+.sleeve:focus-visible { outline: 3px solid #ff0; } .sleeve[aria-pressed=true] { outline: 5px solid #ff0; } #singles h3 { margin-top: 12px; }
+
+/* albums */
+.lps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; } .lp { position: relative; display: grid; place-items: start; aspect-ratio: 1; padding: 7%; background: #f5f5f5; box-shadow: inset 0 0 0 1px #0003, 1px 2px 5px #0004; color: #000; text-decoration: none; }
+.sticker { display: grid; gap: 4px; padding: 12px 16px; background: #fff; box-shadow: 0 0 0 1.5px #000; font: 15px/1.3 var(--type); } .lp img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .lps h3 { margin-top: 14px; }
+
+/* articles */
+#articles { background: #d9dbdc; } .cuttings { columns: 2; column-gap: 24px; margin-bottom: -24px; } .cuttings li { break-inside: avoid; margin-bottom: 24px; background: #f4f4f3; padding: 22px 26px 26px; box-shadow: 0 1px 3px #0006; font: 18px/1.4 var(--serif); }
+.cuttings .from { font: 700 13px/1.3 var(--sans); padding-bottom: 9px; border-bottom: 1px solid #000; } .cuttings h3 { font: 700 clamp(27px, 2.7vw, 36px)/1.06 var(--serif); margin: 14px 0 10px; } .cuttings .by { font-weight: 700; margin-bottom: 6px; }
+
+/* artists: the labels beside the work in a gallery */
+#artists { background: #fff; } .wall { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } .wall li { padding: 24px 24px 26px; background: #fff; box-shadow: 0 0 0 1px #0002, 2px 3px 6px #0004; font: 16px/1.45 var(--sans); }
+.wall h3 { font: 700 27px/1.1 var(--sans); } .wall .work { font: italic 21px/1.25 var(--sans); margin: 4px 0 16px; } .wall .more { margin-top: 16px; }
+
+footer { padding: 26px max(28px, calc((100% - 1180px) / 2)) 40px; border-top: 1px solid #000; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; }
+
+@media (max-width: 1000px) { .top { grid-template-columns: minmax(0, 1fr); } #deck { margin-top: 22px; } #singles { grid-template-columns: repeat(3, minmax(0, 1fr)); } #song { min-height: 0; } h1 { font-size: clamp(60px, 14vw, 110px); } }
+@media (max-width: 640px) {
+  section { padding: 34px 14px 42px; } .top { padding-top: 24px; } h2 { font-size: 27px; } #intro { font-size: 17px; } .bar h2 { font-size: 16.5px; }
+  #singles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; } #singles h3 { font-size: 16px; } #singles p { font-size: 15px; } .lps, .wall { grid-template-columns: minmax(0, 1fr); } .cuttings { columns: 1; } .tools .btn { padding: 6px 10px; }
+}

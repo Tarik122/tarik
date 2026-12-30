@@ -1,91 +1,87 @@
-// Everything you'd want to change lives in this file.
-// In any text, [words](window) makes a link that opens a window:
-// hello, records, film, folders, post, bin or display.
-// [words](https://...) makes a normal link.
+// The words on the site, except the CV, which is in index.html.
+// Links inside text look like [these words](https://...) or [these words](film) to open a window.
 
 window.SITE = {
-  name: "Tarik",
-
-  hello: {
-    title: "Hi, I'm Tarik.",
-    paragraphs: [
-      "Welcome to my corner of the internet. It runs on old computers, vinyl, film and paper, since those are the things I like best.",
-      "[Put a record on](records), [look through the negatives](film), or [open a folder](folders) and see what's filed in there.",
-      "If you want to say hi back, [write me a postcard](post).",
-    ],
-  },
-
-  // The filing cabinet. Each folder holds one kind of paper:
-  //   cards: index cards   list: a to-do list   page: a typed sheet
-  // "blank" adds that many empty index cards at the end.
-  folders: [
-    {
-      tab: "Projects",
-      colour: "#e8b84a",
-      cards: [
-        {
-          title: "This website",
-          text: "An old desktop with a record player, a light table and a cat in it. Plain HTML, CSS and JavaScript, no frameworks.",
-          url: "",
-        },
-      ],
-      blank: 3,
-    },
-    {
-      tab: "Things I like",
-      colour: "#e79a92",
-      page: {
-        title: "Things I like",
-        items: [
-          ["Windows 98", "Grey boxes, loud modems, and a defrag you could watch like television."],
-          ["Vinyl", "You have to get up and turn it over. That's the good part."],
-          ["Film", "Thirty-six tries, and then you wait."],
-          ["Paper", "Takes ink, coffee, and being folded into a pocket."],
-          ["Folders", "Everything gets a place, and a tab so I can find it again."],
-        ],
-      },
-    },
-    {
-      tab: "To do",
-      colour: "#8fb8a6",
-      list: {
-        title: "To do",
-        items: [
-          [true, "Make a website"],
-          [true, "Teach the cat to use the taskbar"],
-          [false, "Put my own photos on the light table"],
-          [false, "File the rest of my projects"],
-          [false, "Get a mailbox for the postcards"],
-          [false, "Tea"],
-        ],
-      },
-    },
+  name: "Tarik Bećarević",
+  email: "tarik@becarevic.net",
+  links: [
+    { label: "Instagram", text: "@tarikbecarevic", url: "https://instagram.com/tarikbecarevic" },
+    { label: "Film photos", text: "@tarikshootsfilm", url: "https://instagram.com/tarikshootsfilm" },
+    { label: "Newspaper", text: "drugaperspektiva.org", url: "https://drugaperspektiva.org/" },
+    { label: "GitHub", text: "Tarik122", url: "https://github.com/Tarik122" },
   ],
 
-  // The light table. The frames are drawings for now. To use your own scans,
-  // put them in a photos folder and write { src: "photos/01.jpg", caption: "..." }
+  // Contact sheet. The files are photos/1.jpg and photos/1-small.jpg, and so on.
   photos: [
-    { scene: "window", caption: "Rain on the window" },
-    { scene: "cabin", caption: "Last light" },
-    { scene: "cat", caption: "Someone's warm spot" },
-    { scene: "train", caption: "The slow train" },
-    { scene: "lighthouse", caption: "End of the pier" },
-    { scene: "oranges", caption: "Three oranges" },
-    { scene: "rooftops", caption: "Everyone's still up" },
-    { scene: "bicycle", caption: "Leaning, not parked" },
+    { n: 1, title: "3AM Studying", film: "Kentmere 100", tall: true, text: "With this image I wanted to capture the feeling of studying late at night, when everything starts to blur together. The notes, the laptop, and the open book that hasn't been touched in hours all start to lose their shape, but you keep trying to read the words and trying to convince yourself you're being productive." },
+    { n: 2, title: "Overwhelmed", film: "Kentmere 100", tall: true, text: "Inspired by Alexey Titarenko's \"City of Shadows\", this image was taken during a break between classes, with students hurriedly walking towards their next class, all blending into one overwhelming mass. It combines multiple long exposures shot from the same location within a 5-minute period." },
+    { n: 3, title: "Attempts", film: "Ilford HP5+ at 800", tall: true, text: "This image was supposed to be an outtake. I was in the middle of photographing another image when I noticed my friend's crumpled German essay on the desk. They had given up on it and tossed it aside. This unplanned shot ended up being better than the one we were actually trying to take." },
+    { n: 4, title: "Cheat Sheet (Puškice)", film: "Kentmere 100", text: "A class before a test, which I won't name for obvious reasons, I noticed my classmates preparing cheat sheets and decided to photograph it. While cheating is condemned by schools, I believe it's an inescapable part of the student experience." },
+    { n: 5, title: "Test Stress", film: "Ilford HP5+ 400", tall: true, text: "This was taken during a geography test. I finished early and asked the teacher if I could photograph students still working. Surprisingly, she agreed, as long as they gave permission. I saw a classmate with her head in her hands, staring at the test, and knew I had to capture it." },
+    { n: 6, title: "The Screen Glow", film: "Kentmere 100", text: "Part of a diptych with Doomscroll, about the effects of high screen time on students. As time goes on, algorithms shape more and more of our interests, hobbies, and personalities, slowly erasing our identities." },
+    { n: 7, title: "Doomscroll", film: "Kentmere 100", tall: true, text: "A continuation of The Screen Glow, and a closer look at students scrolling on their phones. The white light of the screen completely envelops their faces, turning them into blank canvases for algorithms to fill." },
+    { n: 8, title: "Plan B", film: "Ilford HP5+ 400", text: "I was preparing to put away my camera before a test when I saw the cheat sheets on the table and the notes being scribbled onto a wrist. In the rush to meet impossible deadlines, students often find themselves bending the rules." },
+    { n: 9, title: "Time's Running Out", film: "Ilford HP5+ 400", text: "Taken during the same geography test as Test Stress, in the last minutes before the teacher told everyone to finish up. A classmate was still working on an essay question, trying to get a few more words in." },
   ],
 
-  // The postcard. Fill in your email and the Send button starts working.
-  contact: {
-    email: "",
-    links: [{ label: "GitHub", url: "https://github.com/Tarik122" }],
-  },
-
-  // Crumpled paper in the recycle bin.
-  bin: [
-    "Idea: the whole site is one very long scrolling marquee.",
-    "Idea: music that starts by itself. At full volume. No off switch.",
-    "Idea: a visitor counter, but it only counts the cat.",
-    "Under construction GIF (keep?) (no) (maybe)",
+  // Filing cabinet. A sheet is a "note" (typed page), a "cutting" (from a magazine), a "printout" (picture of a website) or a "list".
+  folders: [
+    { tab: "Druga perspektiva", sheets: [
+      { kind: "printout", image: "shots/dp.jpg", alt: "The front page of drugaperspektiva.org, with the soap story as the lead", url: "https://drugaperspektiva.org/", caption: "drugaperspektiva.org, December 2026" },
+      { kind: "note", title: "Druga perspektiva", text: [
+        "The student newspaper of Druga gimnazija Sarajevo, editorially and financially independent from the school. I founded it, I'm its editor-in-chief, and I run the website.",
+        "More than 50 student journalists, over 100 published articles, and more than 100,000 monthly Instagram views for the past three months.",
+        "[Read it](https://drugaperspektiva.org/) or [follow it on Instagram](https://www.instagram.com/drugaperspektiva.dgs/).",
+      ] },
+      { kind: "list", title: "Some of my articles", items: [
+        ["Dec 2026", "Učenici Druge gimnazije već dvije godine nemaju sapuna ni toalet-papira", "No soap or toilet paper in student bathrooms for two years. Soap arrived the day after this ran.", "https://drugaperspektiva.org/ucenici-druge-gimnazije-vec-dvije-godine-nemaju-sapuna-ni-toalet-papira/"],
+        ["Sep 2026", "Sarajevski bend Bez objavio novi singl \"Panika\"", "The Sarajevo band Bez, whose drummer is a student at our school, releases a new single.", "https://drugaperspektiva.org/sarajevski-bend-bez-objavio-novi-singl-panika/"],
+        ["Nov 2025", "Informacije o stipendijama za učenike u Kantonu Sarajevo", "Conditions, amounts and deadlines for municipal scholarships in Sarajevo Canton.", "https://drugaperspektiva.org/informacije-o-stipendijama-za-ucenike-u-kantonu-sarajevo/"],
+        ["Jun 2025", "O hit seriji \"Sram\" pričali smo sa režiserkom Jelenom Gavrilović", "An interview with Jelena Gavrilović, director of the Croatian adaptation of Skam.", "https://drugaperspektiva.org/o-hit-seriji-sram-pricali-smo-sa-reziserkom-jelenom-gavrilovic/"],
+        ["Apr 2025", "Da li moj trud vrijedi manje?", "Two students with perfect grades, two municipalities, two very different scholarships. With Sema Čeljo.", "https://drugaperspektiva.org/da-li-moj-trud-vrijedi-manje/"],
+        ["Feb 2025", "\"Bosno, probudi se!\": Održani protesti u Sarajevu", "Student protests demanding accountability for the floods and landslides that killed 29 people.", "https://drugaperspektiva.org/bosno-probudi-se-odrzani-protesti-u-sarajevu/"],
+      ] },
+    ] },
+    { tab: "Essays, press", sheets: [
+      { kind: "cutting", from: "The Confluence, Issue 3", title: "The Woman Who Wasted My Time", by: "By Tarik Bećarević", text: [
+        "The bus from Zagreb to Sarajevo is advertised as an eight-hour ride, and I'd planned out every hour of it before we even pulled out of the station. I was still coming down from a Lorde concert in Pula, ears ringing, and the plan was to use the ride south to catch up on everything: an article I owed, five or six overdue emails, a podcast queue set to one-and-a-half speed, because normal speed always feels like I'm wasting something.",
+      ], url: "https://www.the-confluence.org/articles/the-woman-who-wasted-my-time", more: "Read the essay" },
+      { kind: "cutting", from: "The New Yorker, Infinite Scroll, 2025", title: "Are You Experiencing Posting Ennui?", by: "By Kyle Chayka", text: [
+        "A column about why ordinary people are posting less on social media. I'm one of the people quoted in it.",
+      ], url: "https://www.newyorker.com/culture/infinite-scroll/are-you-experiencing-posting-ennui", more: "Read the column" },
+      { kind: "note", title: "In progress, for Agelast", text: [
+        "A long-form article in Bosnian on whether resisting AI in education is futile. So far I have interviewed two professors and the assistant principal, surveyed over 100 students and written to the Ministry of Education.",
+      ] },
+    ] },
+    { tab: "Study space", sheets: [
+      { kind: "note", title: "A free place to study in Općina Centar", text: [
+        "For about a year, Armela Rešidović and I have led a campaign for a free study and gathering space for young people in Općina Centar, with support from Youth for Peace and NIT BiH.",
+        "We have collected more than 350 survey responses and more than 490 petition signatures, submitted a proposal to the municipality and met with the mayor.",
+        "[Sign the petition](https://www.change.org/p/formiranje-besplatnog-prostora-za-u%C4%8Denje-i-okupljanje-mladih-u-op%C4%87ini-centar-sarajevo)",
+      ] },
+      { kind: "note", title: "European Parliament, Brussels, 2026", text: [
+        "We presented the project as part of ASPYRE Europe, an EU programme for young people from Bosnia, Italy and Romania.",
+        "There we discussed it with Parliament Vice-President Nicolae Ștefănuță and met Italian MEP Brando Benifei.",
+      ] },
+    ] },
+    { tab: "Economics", sheets: [
+      { kind: "note", title: "Economics Olympiad", text: ["Third place in the national competition. I represented Bosnia and Herzegovina at the 2026 International Final Round in Greece, and I'm applying again this year."] },
+      { kind: "note", title: "Economics World Cup", text: ["My school team reached the final round. We produced a video on a war economy as a news report and filmed on location, including at an armed forces base and in City Hall."] },
+      { kind: "note", title: "Extended Essay", text: ["Did the Federation's Sunday closing law reduce retail sales? Republika Srpska is the comparison group."] },
+    ] },
+    { tab: "Photo, video", sheets: [
+      { kind: "note", title: "Chasing Deadlines", text: ["My first project on film: an exhibition of nine black-and-white photographs about being a high school student, with a website that copies the interface of ManageBac.", "[Look at the contact sheet](film)"] },
+      { kind: "note", title: "Music video, 2026", text: ["Freelance motion graphics editor on Vimoksha's video for a remix of \"Nazovi nekog osim dilera\" featuring Stoposto. Made in After Effects."] },
+      { kind: "note", title: "School", text: ["I have photographed many school events and made one of the senior films."] },
+      { kind: "note", title: "Film", text: ["I shoot on an Olympus OM-2 and develop and scan the film myself. There's more at [@tarikshootsfilm](https://instagram.com/tarikshootsfilm)."] },
+    ] },
+    { tab: "Websites", sheets: [
+      { kind: "printout", image: "shots/deadlines.jpg", alt: "The Chasing Deadlines site, laid out like the ManageBac app", url: "https://deadlines.becarevic.net/", caption: "Chasing Deadlines, the exhibition as a ManageBac page" },
+      { kind: "printout", image: "shots/games.jpg", alt: "The games page of Druga perspektiva with two pixel-art covers", url: "https://drugaperspektiva.org/igre/", caption: "The games page on Druga perspektiva" },
+      { kind: "printout", image: "shots/albums.jpg", alt: "A ranked list of albums", url: "https://tarik122.github.io/albumrankings/", caption: "Album Ranker, which sorts my albums by asking me to choose between two at a time" },
+    ] },
   ],
+
+  // Recycle Bin.
+  bin: [{ name: "10 Deadline Missed.jpg", from: "Chasing Deadlines", text: "This photograph was not completed in time for the exhibition deadline.", url: "https://deadlines.becarevic.net/photo10.html" }],
 };

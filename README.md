@@ -1,35 +1,33 @@
-# Tarik's desktop
+# Tarik Bećarević
 
-A personal site that looks like an old desktop computer, with a record player, a light table, a filing cabinet and a cat in it.
+My website and online CV, set up like a Windows 98 desktop. Two pages:
 
-Plain HTML, CSS and JavaScript. There's nothing to install or build: open `index.html` in a browser.
+- `index.html`: the desktop, with my CV, a contact sheet of film photos, a filing cabinet of projects, a record player and a postcard.
+- `2026.html`: Keepers 2026, my favourite records, albums, articles and artists of the year.
 
-## Changing what it says
+It is plain HTML, CSS and JavaScript. There is nothing to install or build: open `index.html` in a browser, or turn on GitHub Pages for this repository.
 
-All the words, projects, photos and links are in `js/content.js`.
+## Changing things
 
-- **Projects:** add a card to `cards` in the Projects folder. Lower `blank` to show fewer empty cards.
-- **Photos:** make a `photos` folder, put your scans in it, and replace a frame with `{ src: "photos/01.jpg", caption: "..." }`. The site makes the negative for you. Landscape photos fit best.
-- **Email:** fill in `email` and the postcard's Send button starts working.
-- **Links:** add them to `links` and they show up as label tape on the postcard.
-
-Add `#records`, `#film`, `#folders`, `#post`, `#bin` or `#display` to the address to open the page with that window in front.
-
-## Where things are
-
-| File | What it does |
+| What | Where |
 | --- | --- |
-| `js/content.js` | The words, photos and links |
-| `js/desk.js` | Windows, taskbar and what's inside each window |
-| `js/pixels.js` | Wallpapers, icons and the cat |
-| `js/film.js` | The drawn photos, negatives and loupe |
-| `js/music.js` | The four records, played live by the browser |
-| `css/style.css` | How it all looks |
+| The CV | `index.html`, the block marked "The CV" |
+| Folders, photo captions, links, email | `js/content.js` |
+| Keepers 2026 and the record player | `js/favourites.js` |
+| Photos | `photos/`: `1.jpg` (1500 px) and `1-small.jpg` (600 px), and so on |
+| Wallpapers | `photos/wall/`, dithered from four of the photos |
 
-## Putting it online
+Links in `js/content.js` are written `[words](https://address)`. `[words](film)` opens a window; the windows are `cv`, `film`, `folders`, `records`, `post`, `bin` and `display`. Adding `#film` to the address opens that window too.
 
-On GitHub: Settings, Pages, then choose the branch and the `/ (root)` folder.
+The Print button prints the CV on one page.
+
+## Songs and covers
+
+Previews and album covers load from Apple Music when a visitor plays a record or opens Keepers 2026. A song with `preview: null` has no sound, and a cover that doesn't load is replaced by a plain sleeve.
 
 ## Fonts
 
-Mynerve, Courier Prime and Caprasimo are under the SIL Open Font License. The pixel font is "MS Sans Serif" by lou on FontStruct (CC BY-SA 3.0), converted for [98.css](https://github.com/jdan/98.css). License texts are in `fonts/licenses`.
+- Pixel font: "MS Sans Serif" by lou, CC BY-SA 3.0, with č ć đ š ž added here
+- Typewriter: Courier Prime, SIL Open Font License
+
+The licenses are in `fonts/licenses/`.

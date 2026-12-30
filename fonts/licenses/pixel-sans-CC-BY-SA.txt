@@ -2,3 +2,6 @@ The FontStruction “MS Sans Serif”
 (https://fontstruct.com/fontstructions/show/1384746) by “lou” is licensed
 under a Creative Commons Attribution Share Alike license
 (http://creativecommons.org/licenses/by-sa/3.0/).
+
+Changed for this site: the letters č ć đ š ž Č Ć Đ Š Ž and é è ó á ú í were
+added on the same pixel grid. The changed files are under the same license.
