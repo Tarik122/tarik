@@ -17,7 +17,7 @@
   // ---------- windows ----------
 
   const desk = $("#desktop"), wins = {}; let top = 10, active = null;
-  const APPS = [["cv", "doc", "CV.doc"], ["film", "film", "Contact sheet"], ["folders", "folder", "Filing cabinet"], ["2026.html", "star", "Keepers 2026"], ["records", "records", "Record player"], ["post", "post", "Postcard"], ["bin", "bin", "Recycle Bin"]];
+  const APPS = [["cv", "doc", "CV.doc"], ["film", "film", "Contact sheet"], ["folders", "folder", "Filing cabinet"], ["front", "paper", "Front page"], ["player", "player", "Media Player"], ["2026.html", "star", "Keepers 2026"], ["records", "records", "Record player"], ["post", "post", "Postcard"], ["bin", "bin", "Recycle Bin"]];
 
   for (const node of $$(".win")) {
     const id = node.id, title = node.dataset.title, w = (wins[id] = { id, node, title, icon: node.dataset.icon, state: "closed" });
@@ -58,7 +58,7 @@
   const rect = (n) => { const r = n?.getBoundingClientRect(); return r?.width ? r : null; };
 
   function open(id, from, quiet) {
-    const w = wins[id]; if (!w) return; menuOpen(false);
+    const w = wins[id]; if (!w) return; menuOpen(false); if (id === "front") news.load();
     if (w.state === "open") { front(id); return w.node.focus({ preventScroll: true }); }
     const back = w.state === "min" ? $(`#tasks [data-id=${id}]`) : from, first = !w.node.style.left;
     w.state = "open"; w.node.classList.add("open"); if (first) place(w); front(id);
@@ -68,7 +68,7 @@
   }
   function hide(id, state) {
     const w = wins[id], r = rect(w.node); w.state = state; w.node.classList.remove("open"); if (active === id) active = null;
-    if (id === "records" && state === "closed") deck.stop();
+    if (id === "records" && state === "closed") deck.stop(); if (id === "player" && state === "closed") video.stop();
     const next = Object.values(wins).filter((v) => v.state === "open").sort((a, b) => b.node.style.zIndex - a.node.style.zIndex)[0];
     next ? front(next.id) : tasks(); return r;
   }
@@ -147,11 +147,16 @@
   tabs.addEventListener("keydown", (e) => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const all = $$("button", tabs), i = (all.indexOf(document.activeElement) + d + all.length) % all.length; pull(i); all[i].focus(); });
   pull(0);
 
+  // ---------- newspaper and video ----------
+
+  const news = window.Front($(".paper"), window.STORIES), video = window.Video($("#player"), () => deck.stop());
+
   // ---------- record player ----------
 
   const songs = window.KEEPERS.records, list = $("#songs");
   const LINES = { loading: "Loading", playing: "Playing", stopped: "Pick a record", missing: "No preview for", blocked: "The preview couldn't load:" };
   const deck = window.Deck($("#deck"), songs, ({ state, song, i }) => {
+    if (state === "loading" || state === "playing") video.pause();
     $$("button", list).forEach((b, j) => b.setAttribute("aria-pressed", j === i && state !== "stopped"));
     $("#song").replaceChildren(state === "stopped" ? LINES.stopped : el("span", {}, `${LINES[state]} `, el("a", { href: song.url, textContent: song.title }), `, ${song.artist}`));
   });

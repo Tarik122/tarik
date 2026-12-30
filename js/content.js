@@ -63,7 +63,7 @@ window.SITE = {
       { kind: "note", title: "Druga perspektiva", text: [
         "The student newspaper of Druga gimnazija Sarajevo, editorially and financially independent from the school. I founded it in June 2024, I'm its editor-in-chief, and I built and run the website.",
         "More than 50 student journalists, over 100 published articles, and more than 100,000 monthly Instagram views for the past three months.",
-        "[Read it](https://drugaperspektiva.org/) or [follow it on Instagram](https://www.instagram.com/drugaperspektiva.dgs/).",
+        "[See the front page](front), [read it](https://drugaperspektiva.org/) or [follow it on Instagram](https://www.instagram.com/drugaperspektiva.dgs/).",
       ] },
       { kind: "list", title: "Some of my articles", items: [
         ["Dec 2026", "Učenici Druge gimnazije već dvije godine nemaju sapuna ni toalet-papira", "No soap or toilet paper in student bathrooms for two years. Soap arrived the day after this ran.", "https://drugaperspektiva.org/ucenici-druge-gimnazije-vec-dvije-godine-nemaju-sapuna-ni-toalet-papira/"],
@@ -104,7 +104,7 @@ window.SITE = {
     ] },
     { tab: "Photo, video", sheets: [
       { kind: "printout", image: "shots/vimoksha.jpg", alt: "A still from the video: a webcam window open on an old Windows desktop", url: "https://www.youtube.com/watch?v=6hy9dveS6bA", caption: "Vimoksha and Stoposto, Nazovi nekog osim dilera 2" },
-      { kind: "note", title: "Music video for Vimoksha, 2026", text: ["I turned raw webcam footage into an old Windows desktop in After Effects, and worked with the artist on the direction and revisions.", "[Watch the video](https://www.youtube.com/watch?v=6hy9dveS6bA)"] },
+      { kind: "note", title: "Music video for Vimoksha, 2026", text: ["I turned raw webcam footage into an old Windows desktop in After Effects, and worked with the artist on the direction and revisions.", "[Play the video](player)"] },
       { kind: "note", title: "Chasing Deadlines", text: ["My first project on film: an exhibition of nine black-and-white photographs about being a high school student, with a website that copies the interface of ManageBac.", "[Look at the contact sheet](film)"] },
       { kind: "note", title: "School", text: ["I have photographed many school events and made one of the senior films."] },
       { kind: "note", title: "Film", text: ["I shoot on an Olympus OM-2 and develop and scan the film myself. There's more at [@tarikshootsfilm](https://instagram.com/tarikshootsfilm)."] },
